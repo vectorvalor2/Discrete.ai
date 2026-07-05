@@ -1,0 +1,2 @@
+# Discrete Art Studio runtime uses Python 3.11+ standard library only.
+# Development and test tools are declared in pyproject.toml under [project.optional-dependencies].
